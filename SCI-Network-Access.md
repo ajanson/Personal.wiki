@@ -1,4 +1,4 @@
-Written by: Andrew Janson
+Author: Andrew Janson
 
 ###[SCI Shared Computational Systems](https://internal.sci.utah.edu/shared-computational-systems)  
 * I don't know how many of these have FreeSurfer installed  
