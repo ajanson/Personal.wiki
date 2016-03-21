@@ -1,1 +1,3 @@
-Welcome to the Personal wiki!
+All Documentation Pages
+[SCI Network Access](https://github.com/ajanson/Personal/wiki/SCI-Network-Access)  
+
