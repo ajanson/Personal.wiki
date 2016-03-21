@@ -1,6 +1,7 @@
-Author: Andrew Janson
+**Author:** Andrew Janson  
+**Date:** 3/21/2016
 
-**First Follow:**  
+####First Follow:  
 [SCI Network Access](https://github.com/ajanson/Personal/wiki/SCI-Network-Access)
 
 ####Detaching From the Shell
